@@ -1,22 +1,35 @@
+# 以下是搜集的语言，没有先后顺序。
 > 编程语言
 - ` C `
 - ` C++ `
+-
 - ` Objective-C `
 - ` Swift `
+-
 - ` Java `
+- ` Groovy `
+-
 - ` PHP `
+-
+- ` C# `
 - ` VB `
-
+-
+--- 
 
 > 脚本语言
 - ` python `
 - ` Lua `
 - ` javaScript `
 - ` css `
+- ` Ruby `
+
+---
 
 > 数据语言
 - ` SQL `
 - ` VFS ` VFS（virtual File System）的作用就是采用标准的Unix系统调用读写位于不同物理介质上的不同文件系统,即为各类文件系统提供了一个统一的操作界面和应用编程接口。VFS是一个可以让open()、read()、write()等系统调用不用关心底层的存储介质和文件系统类型就可以工作的粘合层。
+
+---
 
 > 未知
 - ` LOLCODE `
