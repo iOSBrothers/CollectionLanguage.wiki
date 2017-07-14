@@ -58,6 +58,7 @@
 - ` Malbolge `
 - ` ~English ` ~English是一门试图模仿自然声音语言的编程语言，其语法非常宽松，使程序员有很大的自由表达空间。
 
+[上百种语言](http://esolangs.org/wiki/Language_list)
 
 参考文献:
 - https://www.zhihu.com/question/20104312 `(里面有小故事，非常耐看)`
