@@ -14,6 +14,9 @@
 - ` C++ ` 【1983 - Bjarne Stroustrup】把他所听说过的一切都试图嫁接到C上，创造出了C++。
 - ` Objective-C ` 【1986 - Brad Cox和Tom Love】 宣称“该语言完美地结合了C的内存安全性与Smalltalk的神奇效率”。现在的历史学家怀疑这两人其实是诵读障碍症患者。
 - ` Perl ` 【1987 - Larry Wall】在电脑前打了个盹，Larry Wall的脑门子压到了键盘上。醒来之后，Larry Wall深信 ，在Larry Wall的显示器上出现的神秘字符串并非是随机的，那是某种编程语言之程序样例的神谕。那必是上帝要他的先知，Larry Wall，去设计的。Perl语言就此诞生了。
+- ` Haskell ` 【1990 - 一个由Simon Peyton-Jones、Paul Hudak、Philip Wadler、Ashton Kutcher和善待动物组织（PETA）】
+- ` Phtyon ` 【1991 - 荷兰程序员Guido van Rossum】
+- ` PHP ` 【1995 - Rasmus Lerdorf】 可编程超链接Pasta（Programmable Hyperlinked Pasta，PHP）”语言
 - ` Swift `
 -
 - ` Java `
